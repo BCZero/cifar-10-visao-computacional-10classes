@@ -30,10 +30,13 @@ Essa técnica de engenharia de dados garantiu a consistência das predições em
 
 ## 📦 Como Instalar e Rodar
 
+## 📦 Como Instalar e Rodar
+
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
-   cd seu-repositorio
+   git clone [https://github.com/BCZero/cifar-10-visao-computacional-10classes.git](https://github.com/BCZero/cifar-10-visao-computacional-10classes.git)
+   cd cifar-10-visao-computacional-10classes
+   
 Crie e ative o ambiente virtual:
 
 Bash
