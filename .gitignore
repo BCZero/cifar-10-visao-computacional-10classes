@@ -1,0 +1,38 @@
+# --- Ambientes Virtuais ---
+# Nunca suba a pasta venv, cada usuário deve criar a sua
+venv/
+venv-gen-ai/
+env/
+.env
+
+# --- Python ---
+# Arquivos compilados e cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# --- Pesos do Modelo (Opcional) ---
+# Se o arquivo .pth for muito grande (>100MB), o GitHub pode rejeitar.
+# Se quiser subir mesmo assim, comente a linha abaixo.
+# models/mobilenet_weights_ep8_acc0909.pth
+
+# --- IDEs e Editores ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Notebooks ---
+# Checkpoints automáticos do Jupyter
+.ipynb_checkpoints/
+
+# --- Sistema Operacional ---
+# Arquivos inúteis que o Windows e Mac criam nas pastas
+thumbs.db
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Logs e Testes ---
+*.log
